@@ -23,9 +23,8 @@
 <a href="https://developer.android.com" title="Android Development"><img src="https://img.shields.io/badge/android-development.svg?style=for-the-badge&logo=android-development&logoColor=white" alt="Android Development"></a>
 <a href="" title="JAVA"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="JAVA"></a>  <a href="https://developer.android.com" title="Android SDK"><img src="https://img.shields.io/badge/androids-sdk-3999120.svg?style=for-the-badge&logo=android-sdk&logoColor=white" alt="Android SDK"></a>
 <a href="https://developer.android.com/studio" title="Android Studio"><img src="https://img.shields.io/badge/clean-architecture-20B2AA.svg?style=for-the-badge&logo=android-studio&logoColor=white" alt="Clean architecture"></a>
-<a href="" title="Android Architecture"><img src="https://img.shields.io/badge/android-architecture-20B2AA?style=for-the-badge&logo=android&logoColor=white" alt="Android Architecture"></a>
+<a href="" title="Android Architecture"><img src="https://img.shields.io/badge/android-architecture-20B2AA?style=for-the-badge&logo=android&logoColor=white" alt="Android Architecture"><a>
 <a href="" title="Object-Oriented Programming (OOP)"><img src="https://img.shields.io/badge/object_oriented_programming-oop-636363?style=for-the-badge&logo=objectorientedprogramming" alt="Object-Oriented Programming (OOP)"></a>  
-  
 <a href="" title="Design Patterns"><img src="https://img.shields.io/badge/design-patterns-0A75AD?style=for-the-badge&logo=design-patterns&logoColor=white" alt="Design Patterns"></a>
 <a href="" title="SOLID Design Principles"><img src="https://img.shields.io/badge/solid-design_principles-333333?style=for-the-badge&logo=solid-design-principles&logoColor=white" alt="SOLID Design Principles"></a>
 <a href="" title="Kotlin Coroutines"><img src="https://img.shields.io/badge/kotlin-coroutines-008000.svg?style=for-the-badge&logo=kotlin-coroutines&logoColor=white" alt="Kotlin Coroutines"></a>
@@ -39,23 +38,20 @@
 <a href="" title="Agile Methodologies"><img src="https://img.shields.io/badge/agile-methodologies-3121011.svg?style=for-the-badge&logo=agile-methodologies" alt="Agile Methodologies"></a>
 <a href="https://maps.google.com" title="Google Maps"><img src="https://img.shields.io/badge/googlemaps-636363?style=for-the-badge&logo=googlemaps" alt="Google Maps"></a>
 <a href="" title="C++"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"></a>
-  <a href="" title="SQL"><img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" alt="SQL"></a>
-
-
 <a href="" title="Postman"><img src="https://img.shields.io/badge/Posrman-ED8B00?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"></a>
 </p>
 
 ### My Works
 
-<img align="right" src="https://github.com/SalimBadea/androidTask/assets/37668158/2ba18dfc-c54a-4c1d-a7f4-a5205423471c" alt="Talab-Driver" style="height: 440px; width:230px;" />
+<img align="right" src="https://github.com/user-attachments/assets/53310278-4e18-4145-8ae0-4043f4e0683" alt="Drobi" style="height: 440px; width:230px;" />
 
-### Ta3lim-es
-Ta3lim-es is an educational project, play videos, show PDF, live streaming, comment on video with text and voice, real time notifications,
+### Drobi
+Ride-hailing and driver applications featuring scheduled rides, transparent pricing, verified drivers, real-time trip tracking, and driver subscription management
 
 #### Developed with
 - Kotlin
 - Hilt 
-- MVI architecture
+- MVVM architecture
 - Coroutines
 - Clean architecture
 - Retrofit
