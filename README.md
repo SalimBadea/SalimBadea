@@ -26,8 +26,8 @@
 <a href="" title="Android Architecture"><img src="https://img.shields.io/badge/android-architecture-20B2AA?style=for-the-badge&logo=android&logoColor=white" alt="Android Architecture"></a>
 <a href="" title="Object-Oriented Programming (OOP)"><img src="https://img.shields.io/badge/object_oriented_programming-333333?style=for-the-badge&logo=Object-oriented programming" alt="Object-Oriented Programming (OOP)"></a>  
   
-<a href="" title="Design Patterns"><img src="https://img.shields.io/badge/Design Patterns-0A75AD?style=for-the-badge&logo=Design Patterns&logoColor=white" alt="Design Patterns"></a>
-<a href="" title="SOLID Design Principles"><img src="https://img.shields.io/badge/SOLID Design Principles-333333?style=for-the-badge&logo=SOLID Design Principles&logoColor=white" alt="SOLID Design Principles"></a>
+<a href="" title="Design Patterns"><img src="https://img.shields.io/badge/design-patterns-0A75AD?style=for-the-badge&logo=design-patterns&logoColor=white" alt="Design Patterns"></a>
+<a href="" title="SOLID Design Principles"><img src="https://img.shields.io/badge/solid-design-principles-333333?style=for-the-badge&logo=solid-design-principles&logoColor=white" alt="SOLID Design Principles"></a>
 <a href="" title="Kotlin Coroutines"><img src="https://img.shields.io/badge/Kotlin Coroutines-008000.svg?style=for-the-badge&logo=Kotlin Coroutines&logoColor=white" alt="Kotlin Coroutines"></a>
 <a href="" title="Retrofit"><img src="https://img.shields.io/badge/Retrofit-794044.svg?style=for-the-badge&logo=Retrofit&logoColor=white" alt="Retrofit"></a>
 <a href="" title="Hilt"><img src="https://img.shields.io/badge/Hilt-FF7F50.svg?style=for-the-badge&logo=Hilt&logoColor=white" alt="Hilt"></a>
