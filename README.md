@@ -19,7 +19,7 @@
 <br>
 <p align="center">
 <a href="" title="Kotlin"><img src="https://img.shields.io/badge/kotlin-BE93D4?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"></a>
-<a href="" title="JetpackCompose"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/jetpack-compose/default.svg?style=for-the-badge&logo=jetpack-compose"
+<a href="" title="Jetpack Compose"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/jetpack-compose/default.svg?style=for-the-badge&logo=jetpack-compose"
   alt="Jetpack Compose" width="24" height="24"></a>
 <a href="https://developer.android.com" title="Android"><img src="https://img.shields.io/badge/android-development.svg?style=for-the-badge&logo=android-development&logoColor=white" alt="Android Development"></a>
 <a href="" title="JAVA"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="JAVA"></a>  <a href="https://developer.android.com" title="Android SDK"><img src="https://img.shields.io/badge/androids-sdk-3999120.svg?style=for-the-badge&logo=android-sdk&logoColor=white" alt="Android SDK"></a>
