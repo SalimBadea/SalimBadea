@@ -24,7 +24,7 @@
 <a href="" title="JAVA"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="JAVA"></a>  <a href="https://developer.android.com" title="Android SDK"><img src="https://img.shields.io/badge/androids-sdk-3999120.svg?style=for-the-badge&logo=android-sdk&logoColor=white" alt="Android SDK"></a>
 <a href="https://developer.android.com/studio" title="Android Studio"><img src="https://img.shields.io/badge/clean-architecture-20B2AA.svg?style=for-the-badge&logo=android-studio&logoColor=white" alt="Clean architecture"></a>
 <a href="" title="Android Architecture"><img src="https://img.shields.io/badge/android-architecture-20B2AA?style=for-the-badge&logo=android&logoColor=white" alt="Android Architecture"></a>
-<a href="" title="Object-Oriented Programming (OOP)"><img src="https://img.shields.io/badge/object_oriented_programming-20B2AA?style=for-the-badge&logo=Object-oriented programming" alt="Object-Oriented Programming (OOP)"></a>  
+<a href="" title="Object-Oriented Programming (OOP)"><img src="https://img.shields.io/badge/object_oriented_programming-20B2AA?style=for-the-badge&logo=Object-oriented programming" alt="OOP"></a>  
   
 <a href="" title="Design Patterns"><img src="https://img.shields.io/badge/Design Patterns-0A75AD?style=for-the-badge&logo=Design Patterns&logoColor=white" alt="Design Patterns"></a>
 <a href="" title="SOLID Design Principles"><img src="https://img.shields.io/badge/SOLID Design Principles-333333?style=for-the-badge&logo=SOLID Design Principles&logoColor=white" alt="SOLID Design Principles"></a>
