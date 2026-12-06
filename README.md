@@ -19,7 +19,7 @@
 <br>
 <p align="center">
 <a href="" title="Kotlin"><img src="https://img.shields.io/badge/kotlin-BE93D4?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"></a>
-<a href="https://developer.android.com/compose" title="Jetpack Compose"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/jetpack-compose/default.svg" width="24" height="24" alt="Jetpack Compose"></a>
+<a href="https://developer.android.com/compose" title="Jetpack Compose"><img src="https://img.shields.io/badge/jetpack_compose-333333?style=for-the-badge&logo=jetpackcompose" width="24" height="24" alt="Jetpack Compose"></a>
 <a href="https://developer.android.com" title="Android Development"><img src="https://img.shields.io/badge/android-development.svg?style=for-the-badge&logo=android-development&logoColor=white" alt="Android Development"></a>
 <a href="" title="JAVA"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="JAVA"></a>  <a href="https://developer.android.com" title="Android SDK"><img src="https://img.shields.io/badge/androids-sdk-3999120.svg?style=for-the-badge&logo=android-sdk&logoColor=white" alt="Android SDK"></a>
 <a href="https://developer.android.com/studio" title="Android Studio"><img src="https://img.shields.io/badge/clean-architecture-20B2AA.svg?style=for-the-badge&logo=android-studio&logoColor=white" alt="Clean architecture"></a>
@@ -33,7 +33,7 @@
 <a href="" title="Hilt"><img src="https://img.shields.io/badge/Hilt-FF7F50.svg?style=for-the-badge&logo=Hilt&logoColor=white" alt="Hilt"></a>
 <a href="" title="Dependency Injection"><img src="https://img.shields.io/badge/Dependency Injection-FF7F50.svg?style=for-the-badge&logo=Dependency Injection&logoColor=white" alt="Dependency Injection"></a>
 <a href="https://https://firebase.google.com" title="Firebase"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/firebase/default.svg?style=for-the-badge&logo=Firebase" alt="Firebase" width="24" height="24"></a>
-<a href="\https://socket.io" title="Socket.io"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/socket-io/default.svg.svg?style=for-the-badge&logo=git" alt="Socket.io"></a>
+<a href="\https://socket.io" title="Socket.io"><img src="https://https://img.shields.io/badge/firebase-3121011?style=for-the-badge&logo=git" alt="Socket.io"></a>
 <a href="https://git-scm.com/" title="Git"><img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
 <a href="https://github.com/" title="GitHub"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="" title="Agile Methodologies"><img src="https://img.shields.io/badge/Agile Methodologies-3121011.svg?style=for-the-badge&logo=Agile Methodologies" alt="Agile Methodologies"></a>
