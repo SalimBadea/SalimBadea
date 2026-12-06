@@ -32,7 +32,7 @@
 <a href="" title="Retrofit"><img src="https://img.shields.io/badge/Retrofit-794044.svg?style=for-the-badge&logo=Retrofit&logoColor=white" alt="Retrofit"></a>
 <a href="" title="Hilt"><img src="https://img.shields.io/badge/Hilt-FF7F50.svg?style=for-the-badge&logo=Hilt&logoColor=white" alt="Hilt"></a>
 <a href="" title="Dependency Injection"><img src="https://img.shields.io/badge/Dependency Injection-FF7F50.svg?style=for-the-badge&logo=Dependency Injection&logoColor=white" alt="Dependency Injection"></a>
-<a href="https://https://firebase.google.com" title="Firebase"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/firebase/default.svg?style=for-the-badge&logo=Firebase" alt="Firebase"></a>
+<a href="https://https://firebase.google.com" title="Firebase"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/firebase/default.svg?style=for-the-badge&logo=Firebase" alt="Firebase" width="24" height="24"></a>
 <a href="\https://socket.io" title="Socket.io"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/socket-io/default.svg.svg?style=for-the-badge&logo=git" alt="Socket.io"></a>
 <a href="https://git-scm.com/" title="Git"><img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
 <a href="https://github.com/" title="GitHub"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
