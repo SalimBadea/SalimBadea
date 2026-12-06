@@ -43,7 +43,7 @@
 
 ### My Works
 
-<img align="right" src="https://private-user-images.githubusercontent.com/37668158/731414049-53310278-4e18-4145-8ae0-4043f4e0683e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY1NjU5NzYsIm5iZiI6MTc5NjU2NTY3NiwicGF0aCI6Ii8zNzY2ODE1OC83MzE0MTQwNDktNTMzMTAyNzgtNGUxOC00MTQ1LThhZTAtNDA0M2Y0ZTA2ODNlLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjA2VDE0MDExNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTY1YjFkZTRkZTQwMzBmMzA0ODJkNzEyNDBjYjc5Y2FhYmVlZWY2Y2I1ZDk5ZTYyZDE5NDg4NzEwMGIxZDI3YTUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ttP7MeMWBfpdJF3vFKNyb5Ga99w-JD2J7QWSlDXb-OY" alt="Drobi" style="height: 440px; width:230px;" />
+<img align="right" src="https://github.com/SalimBadea/MyTaxiDriver/issues/2#issuecomment-7458616063" alt="Drobi" style="height: 440px; width:230px;" />
 
 ### Drobi
 Ride-hailing and driver applications featuring scheduled rides, transparent pricing, verified drivers, real-time trip tracking, and driver subscription management
@@ -61,7 +61,7 @@ Ride-hailing and driver applications featuring scheduled rides, transparent pric
 <p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.drobi" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
 <hr>
   
-<img align="right" src="https://private-user-images.githubusercontent.com/37668158/731414049-53310278-4e18-4145-8ae0-4043f4e0683e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY1NjU5NzYsIm5iZiI6MTc5NjU2NTY3NiwicGF0aCI6Ii8zNzY2ODE1OC83MzE0MTQwNDktNTMzMTAyNzgtNGUxOC00MTQ1LThhZTAtNDA0M2Y0ZTA2ODNlLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjA2VDE0MDExNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTY1YjFkZTRkZTQwMzBmMzA0ODJkNzEyNDBjYjc5Y2FhYmVlZWY2Y2I1ZDk5ZTYyZDE5NDg4NzEwMGIxZDI3YTUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ttP7MeMWBfpdJF3vFKNyb5Ga99w-JD2J7QWSlDXb-OY" alt="Drobi Captain" style="height: 440px; width:230px;" />
+<img align="right" src="https://github.com/SalimBadea/MyTaxiDriver/issues/2#issuecomment-7458693585" alt="Drobi Captain" style="height: 440px; width:230px;" />
 
 ### Drobi Captain
 Ride-hailing and driver applications featuring scheduled rides, transparent pricing, verified drivers, real-time trip tracking, and driver subscription management
@@ -134,10 +134,10 @@ A healthcare services marketplace connecting users with healthcare providers, in
 <p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.museif" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
 <hr>
 
-<img align="right" src="https://github.com/SalimBadea/androidTask/assets/37668158/b28e751b-1b02-4784-871f-9195ccb9a856" alt="Talab-Driver" style="height: 440px; width:230px;" />
+<img align="right" src="https://github.com/user-attachments/assets/f8bb6f5f-3fd6-4a68-88b6-d18d90fe1d96" alt="Qatret Maa" style="height: 440px; width:230px;" />
 
-  ### Siyankom
-This application to A comprehensive solution for accurate and professional home maintenance, connecting users with skilled technicians in electricity, air conditioning, and plumbing.
+  ### Qatret Maa - قطرة ماء
+As part of its efforts to enhance its services to families in need, the Al-Birr Charitable Society has developed a digital project to streamline the process of ordering water tank refills in an organized and efficient manner. The project aims to improve the beneficiaries' experience by providing a modern technological tool that allows them to easily submit their requests without the need for travel or long waits.
 
 #### Developed with
 - Kotlin
@@ -149,7 +149,43 @@ This application to A comprehensive solution for accurate and professional home 
 - Repository pattern
 - Android architecture components
 
-<p></a> <a href="https://play.google.com/store/apps/details?id=com.moltaqaa.siyankom.android" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
+<p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.qatret_maa" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
+<hr>
+  
+<img align="right" src="https://github.com/user-attachments/assets/1260721b-85c9-4267-9c1b-e4c6b4882a68" alt="Mazadaty" style="height: 440px; width:230px;" />
+
+### Mazadaty - مزاداتي
+An online auction application supporting live auction tracking and scheduled auctions, allowing users to participate in bidding activities.
+
+#### Developed with
+- Kotlin
+- Hilt 
+- MVVM architecture
+- Coroutines
+- Clean architecture
+- Retrofit
+- Repository pattern
+- Android architecture components
+
+<p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.mazadaty" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
+<hr>
+
+<img align="right" src="https://github.com/user-attachments/assets/9cf3f922-98a1-41d1-b30e-bf73bb9e01e2" alt="Nagdek" style="height: 440px; width:230px;" />
+
+### Nagdek - نجديك للذبائح
+A livestock marketplace application that enables customers to browse and select livestock based on their needs and preferences.
+
+#### Developed with
+- Kotlin
+- Hilt 
+- MVVM architecture
+- Coroutines
+- Clean architecture
+- Retrofit
+- Repository pattern
+- Android architecture components
+
+<p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.nagdek" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
 <hr>
   
 ## 📊 MY Github Stats
