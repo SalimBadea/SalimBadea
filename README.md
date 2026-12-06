@@ -28,15 +28,15 @@
   
 <a href="" title="Design Patterns"><img src="https://img.shields.io/badge/design-patterns-0A75AD?style=for-the-badge&logo=design-patterns&logoColor=white" alt="Design Patterns"></a>
 <a href="" title="SOLID Design Principles"><img src="https://img.shields.io/badge/solid-design_principles-333333?style=for-the-badge&logo=solid-design-principles&logoColor=white" alt="SOLID Design Principles"></a>
-<a href="" title="Kotlin Coroutines"><img src="https://img.shields.io/badge/Kotlin Coroutines-008000.svg?style=for-the-badge&logo=Kotlin Coroutines&logoColor=white" alt="Kotlin Coroutines"></a>
-<a href="" title="Retrofit"><img src="https://img.shields.io/badge/Retrofit-794044.svg?style=for-the-badge&logo=Retrofit&logoColor=white" alt="Retrofit"></a>
-<a href="" title="Hilt"><img src="https://img.shields.io/badge/Hilt-FF7F50.svg?style=for-the-badge&logo=Hilt&logoColor=white" alt="Hilt"></a>
-<a href="" title="Dependency Injection"><img src="https://img.shields.io/badge/Dependency Injection-FF7F50.svg?style=for-the-badge&logo=Dependency Injection&logoColor=white" alt="Dependency Injection"></a>
-<a href="https://https://firebase.google.com" title="Firebase"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/firebase/default.svg?style=for-the-badge&logo=Firebase" alt="Firebase" width="24" height="24"></a>
-<a href="\https://socket.io" title="Socket.io"><img src="https://https://img.shields.io/badge/firebase-3121011?style=for-the-badge&logo=git" alt="Socket.io"></a>
+<a href="" title="Kotlin Coroutines"><img src="https://img.shields.io/badge/kotlin-coroutines-008000.svg?style=for-the-badge&logo=kotlin-coroutines&logoColor=white" alt="Kotlin Coroutines"></a>
+<a href="" title="Retrofit"><img src="https://img.shields.io/badge/retrofit-794044.svg?style=for-the-badge&logo=Retrofit&logoColor=white" alt="Retrofit"></a>
+<a href="" title="Hilt"><img src="https://img.shields.io/badge/hilt-FF7F50.svg?style=for-the-badge&logo=Hilt&logoColor=white" alt="Hilt"></a>
+<a href="" title="Dependency Injection"><img src="https://img.shields.io/badge/dependency-injection-FF7F50?style=for-the-badge&logo=dependency-injection&logoColor=white" alt="Dependency Injection"></a>
+<a href="https://https://firebase.google.com" title="Firebase"><img src="https://img.shields.io/badge/firebase-008000?style=for-the-badge&logo=Firebase" alt="Firebase" width="24" height="24"></a>
+<a href="\https://socket.io" title="Socket.io"><img src="https://img.shields.io/badge/socket.io-FF7F50?style=for-the-badge&logo==socket.io" alt="Socket.io"></a>
 <a href="https://git-scm.com/" title="Git"><img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
 <a href="https://github.com/" title="GitHub"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="" title="Agile Methodologies"><img src="https://img.shields.io/badge/Agile Methodologies-3121011.svg?style=for-the-badge&logo=Agile Methodologies" alt="Agile Methodologies"></a>
+<a href="" title="Agile Methodologies"><img src="https://img.shields.io/badge/agile-methodologies-3121011.svg?style=for-the-badge&logo=agile-methodologies" alt="Agile Methodologies"></a>
 <a href="https://maps.google.com" title="Google Maps"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-maps/default.svg?style=for-the-badge&logo=Google Maps" alt="Google Maps" width="24" height="24"></a>
 <a href="" title="C++"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"></a>
   <a href="" title="SQL"><img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" alt="SQL"></a>
