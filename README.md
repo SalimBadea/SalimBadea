@@ -13,6 +13,7 @@
 <a href="mailto:salembadiea@gmail.com"title="Gmail"><img src="https://img.shields.io/badge/gmail-%23F05033.svg?style=for-the-badge&logo=gmail&logoColor=white"/></a>  
 <a href="https://www.facebook.com/profile.php?id=100004091193310" title="Facebook"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/salem-abdelbadea" title="LinkedIn"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://salembadiea.lovable.app/"title="Portfolio"><img src="https://img.shields.io/badge/portfolio-3F05066?style=for-the-badge&logo=portfolio&logoColor=white"/></a>  
 </p>
 
 ## 🛠 Languages and Tools
