@@ -33,7 +33,7 @@
 <a href="" title="Hilt"><img src="https://img.shields.io/badge/hilt-FF7F50.svg?style=for-the-badge&logo=Hilt&logoColor=white" alt="Hilt"></a>
 <a href="" title="Dependency Injection"><img src="https://img.shields.io/badge/dependency-injection-FF7F50?style=for-the-badge&logo=dependency-injection&logoColor=white" alt="Dependency Injection"></a>
 <a href="https://https://firebase.google.com" title="Firebase"><img src="https://img.shields.io/badge/firebase-008000?style=for-the-badge&logo=Firebase" alt="Firebase"></a>
-<a href="\https://socket.io" title="Socket.io"><img src="https://img.shields.io/badge/socket.io-FF7F50?style=for-the-badge&logo==socket.io" alt="Socket.io"></a>
+<a href="https://socket.io" title="Socket.io"><img src="https://img.shields.io/badge/socket.io-FF7F50?style=for-the-badge&logo=socket.io" alt="Socket.io"></a>
 <a href="https://git-scm.com/" title="Git"><img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
 <a href="https://github.com/" title="GitHub"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="" title="Agile Methodologies"><img src="https://img.shields.io/badge/agile-methodologies-3121011.svg?style=for-the-badge&logo=agile-methodologies" alt="Agile Methodologies"></a>
