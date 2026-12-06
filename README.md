@@ -1,6 +1,6 @@
 <h1 align="center">اللهم صّلِ وسَلّمْ عَلۓِ نَبِيْنَا مُحَمد</h1>
-<h1 align="center">Hello 👋, I'm Salem Badiea</h1>
-<h3 align="center">Interested in Mobile Development as Android</h3>
+<h1 align="center">Hello 👋, I'm Salem Abd-ElBadiea</h1>
+<h3 align="center">Interested in Software Mobile Development</h3>
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=SalimBadea&label=Profile%20views&color=0e75b6&style=flat" alt="SalimBadea" />
                    <img src="https://img.shields.io/github/followers/SalimBadea?label=Followers" alt="SalimBadea" />
 </p>
@@ -10,21 +10,39 @@
 📩 Connect with me
 -->
 <p align="center">
-<a href="mailto:salimsiko56@gmail.com"title="Gmail"><img src="https://img.shields.io/badge/gmail-%23F05033.svg?style=for-the-badge&logo=gmail&logoColor=white"/></a>  
+<a href="mailto:salembadiea@gmail.com"title="Gmail"><img src="https://img.shields.io/badge/gmail-%23F05033.svg?style=for-the-badge&logo=gmail&logoColor=white"/></a>  
 <a href="https://www.facebook.com/profile.php?id=100004091193310" title="Facebook"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/salim-badiea-%F0%9F%87%B5%F0%9F%87%B8-28aa99164/" title="LinkedIn"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/salem-abdelbadea" title="LinkedIn"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
 ## 🛠 Languages and Tools
 <br>
 <p align="center">
+<a href="" title="Kotlin"><img src="https://img.shields.io/badge/kotlin-BE93D4?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"></a>
+<a href="" title="JetpackCompose"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/jetpack-compose/default.svg"
+  alt="Jetpack Compose" width="24" height="24"></a>
+<a href="https://developer.android.com" title="Android"><img src="https://img.shields.io/badge/android-development.svg?style=for-the-badge&logo=android-development&logoColor=white" alt="Android Development"></a>
+<a href="" title="JAVA"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="JAVA"></a>  <a href="https://developer.android.com" title="Android SDK"><img src="https://img.shields.io/badge/androids-sdk-3999120.svg?style=for-the-badge&logo=android-sdk&logoColor=white" alt="Android SDK"></a>
+<a href="https://developer.android.com/studio" title="Android Studio"><img src="https://img.shields.io/badge/clean-architecture-20B2AA.svg?style=for-the-badge&logo=android-studio&logoColor=white" alt="Clean architecture"></a>
+<a href="" title="Android Architecture"><img src="https://img.shields.io/badge/android-architecture-20B2AA?style=for-the-badge&logo=Android Architecture&logoColor=white" alt="Android Architecture"></a>
+<a href="" title="Object-Oriented Programming (OOP)"><img src="https://img.shields.io/badge/Object_Oriented_Programming_(OOP)-20B2AA?style=for-the-badge&logo=Android Architecture&logoColor=white" alt="Object-Oriented Programming (OOP)"></a>  
+  
+<a href="" title="Design Patterns"><img src="https://img.shields.io/badge/Design Patterns-0A75AD?style=for-the-badge&logo=Design Patterns&logoColor=white" alt="Design Patterns"></a>
+<a href="" title="SOLID Design Principles"><img src="https://img.shields.io/badge/SOLID Design Principles-333333?style=for-the-badge&logo=SOLID Design Principles&logoColor=white" alt="SOLID Design Principles"></a>
+<a href="" title="Kotlin Coroutines"><img src="https://img.shields.io/badge/Kotlin Coroutines-008000.svg?style=for-the-badge&logo=Kotlin Coroutines&logoColor=white" alt="Kotlin Coroutines"></a>
+<a href="" title="Retrofit"><img src="https://img.shields.io/badge/Retrofit-794044.svg?style=for-the-badge&logo=Retrofit&logoColor=white" alt="Retrofit"></a>
+<a href="" title="Hilt"><img src="https://img.shields.io/badge/Hilt-FF7F50.svg?style=for-the-badge&logo=Hilt&logoColor=white" alt="Hilt"></a>
+<a href="" title="Dependency Injection"><img src="https://img.shields.io/badge/Dependency Injection-FF7F50.svg?style=for-the-badge&logo=Dependency Injection&logoColor=white" alt="Dependency Injection"></a>
+<a href="https://https://firebase.google.com" title="Firebase"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/firebase/default.svg?style=for-the-badge&logo=Firebase" alt="Firebase"></a>
+<a href="\https://socket.io" title="Socket.io"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/socket-io/default.svg.svg?style=for-the-badge&logo=git" alt="Socket.io"></a>
 <a href="https://git-scm.com/" title="Git"><img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
 <a href="https://github.com/" title="GitHub"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
- <a href="https://developer.android.com/studio" title="Android Studio"><img src="https://img.shields.io/badge/android%20Studio-%23999120.svg?style=for-the-badge&logo=android-studio&logoColor=white" alt="Android Studio"></a>
+<a href="" title="Agile Methodologies"><img src="https://img.shields.io/badge/Agile Methodologies-3121011.svg?style=for-the-badge&logo=Agile Methodologies" alt="Agile Methodologies"></a>
+<a href="https://maps.google.com" title="Google Maps"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-maps/default.svg?style=for-the-badge&logo=Google Maps" alt="Google Maps"></a>
 <a href="" title="C++"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"></a>
   <a href="" title="SQL"><img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" alt="SQL"></a>
-<a href="" title="JAVA"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="JAVA"></a>
-<a href="" title="Kotlin"><img src="https://img.shields.io/badge/kotlin-BE93D4?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"></a>
+
+
 <a href="" title="Postman"><img src="https://img.shields.io/badge/Posrman-ED8B00?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"></a>
 </p>
 
