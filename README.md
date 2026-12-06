@@ -58,13 +58,13 @@ Ride-hailing and driver applications featuring scheduled rides, transparent pric
 - Repository pattern
 - Android architecture components
 
-<p></a> <a href="https://play.google.com/store/apps/details?id=com.salim.ta3limes" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
+<p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.drobi" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
 <hr>
   
-<img align="right" src="https://github.com/user-attachments/assets/b707318b-7d47-4fcc-80a0-3fb8518fd6e2" alt="Talab-Driver" style="height: 440px; width:230px;" />
+<img align="right" src="https://github.com/SalimBadea/MyTaxiDriver/issues/2#issuecomment-7458693585" alt="Drobi Captain" style="height: 440px; width:230px;" />
 
-### Farhety
-Farhety ia an sevices application for End-Users, order tracking, real time chat, real time notifications<br />
+### Drobi Captain
+Ride-hailing and driver applications featuring scheduled rides, transparent pricing, verified drivers, real-time trip tracking, and driver subscription management
 
 #### Developed with
 - Kotlin
@@ -76,31 +76,50 @@ Farhety ia an sevices application for End-Users, order tracking, real time chat,
 - Repository pattern
 - Android architecture components
 
-<p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.farhety" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
+<p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.drobi_captain&hl=en" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
 <hr>
   
-<img align="right" src="https://github.com/user-attachments/assets/d83aa8bb-358c-4d24-886d-9b7616a50741" alt="Talab-Driver" style="height: 440px; width:230px;" />
+<img align="right" src="https://github.com/user-attachments/assets/d83aa8bb-358c-4d24-886d-9b7616a50741" alt="My Taxi" style="height: 440px; width:230px;" />
 
-### Farhety-Provider
-Farhety-Provider ia an sevices application for Services Providers, order tracking, real time chat, real time notifications<br />
+### My Taxi - ماي تاكسي
+lets you book taxis, transport passengers, or send packages across Saudi Arabia with ease. Enjoy smart ride options, ride-sharing, points rewards, real-time tracking, and flexible payment—all in one convenient app
 
 #### Developed with
 - Kotlin
 - Hilt 
 - MVVM architecture
 - Coroutines
-- Clean architecture
+- Modularization
 - Retrofit
 - Repository pattern
 - Android architecture components
 
-<p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.farhety_provider" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
+<p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.Mytaxi" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
 <hr>
   
-<img align="right" src="https://github.com/SalimBadea/androidTask/assets/37668158/78d0b50c-3afb-44e0-9bf9-7aec2f0a5a4d" alt="Farhety-Provider" style="height: 440px; width:230px;" />
+<img align="right" src="https://github.com/user-attachments/assets/9325a9b9-7389-4337-bd41-942cef51831e" alt="My Taxi Captain" style="height: 440px; width:230px;" />
 
-### Talab-Driver
-Talab-Driver ia an e-commerce application for Drivers, fast orders, google map tracking, real time chat, real time notifications, online payment<br />
+### MyTaxi-Captain-ماي تاكسي كابتن
+lets you book taxis, transport passengers, or send packages across Saudi Arabia with ease. Enjoy smart ride options, ride-sharing, points rewards, real-time tracking, and flexible payment—all in one convenient app
+<br />
+
+#### Developed with
+- Kotlin
+- Hilt 
+- MVVM architecture
+- Coroutines
+- Modularrization
+- Retrofit
+- Repository pattern
+- Android architecture components
+
+<p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.Mytaxi_capten" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
+<hr>
+  
+<img align="right" src="https://github.com/user-attachments/assets/854ddc22-ca12-4e84-a2cd-43e0163e2a50" alt="Musaaf" style="height: 440px; width:230px;" />
+
+### Musaaf - مسعف
+A healthcare services marketplace connecting users with healthcare providers, including laboratories, and pharmacies.
 
 #### Developed with
 - Kotlin
@@ -112,25 +131,7 @@ Talab-Driver ia an e-commerce application for Drivers, fast orders, google map t
 - Repository pattern
 - Android architecture components
 
-<p></a> <a href="https://play.google.com/store/apps/details?id=net.moltaqa.talab_driver" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
-<hr>
-  
-<img align="right" src="https://github.com/SalimBadea/androidTask/assets/37668158/e0b62949-3301-4613-8120-bf70b8f2e0f1" alt="Talab-Driver" style="height: 440px; width:230px;" />
-
-### Talab-Client
-Talab-Client ia an e-commerce application for end users, online store, fast orders, google map tracking, real time chat, real time notifications, online payment
-
-#### Developed with
-- Kotlin
-- Hilt 
-- MVI architecture
-- Coroutines
-- Clean architecture
-- Retrofit
-- Repository pattern
-- Android architecture components
-
-<p></a> <a href="https://play.google.com/store/apps/details?id=net.moltaqa.talab_client" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
+<p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.museif" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
 <hr>
 
 <img align="right" src="https://github.com/SalimBadea/androidTask/assets/37668158/b28e751b-1b02-4784-871f-9195ccb9a856" alt="Talab-Driver" style="height: 440px; width:230px;" />
