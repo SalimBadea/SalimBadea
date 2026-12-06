@@ -20,11 +20,11 @@
 <p align="center">
 <a href="" title="Kotlin"><img src="https://img.shields.io/badge/kotlin-BE93D4?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"></a>
 <a href="" title="Jetpack Compose"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/jetpack-compose/default.svg" width="24" height="24" alt="Jetpack Compose"></a>
-<a href="https://developer.android.com" title="Android"><img src="https://img.shields.io/badge/android-development.svg?style=for-the-badge&logo=android-development&logoColor=white" alt="Android Development"></a>
+<a href="https://developer.android.com" title="Android Development"><img src="https://img.shields.io/badge/android-development.svg?style=for-the-badge&logo=android-development&logoColor=white" alt="Android Development"></a>
 <a href="" title="JAVA"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="JAVA"></a>  <a href="https://developer.android.com" title="Android SDK"><img src="https://img.shields.io/badge/androids-sdk-3999120.svg?style=for-the-badge&logo=android-sdk&logoColor=white" alt="Android SDK"></a>
 <a href="https://developer.android.com/studio" title="Android Studio"><img src="https://img.shields.io/badge/clean-architecture-20B2AA.svg?style=for-the-badge&logo=android-studio&logoColor=white" alt="Clean architecture"></a>
 <a href="" title="Android Architecture"><img src="https://img.shields.io/badge/android-architecture-20B2AA?style=for-the-badge&logo=android&logoColor=white" alt="Android Architecture"></a>
-<a href="" title="Object-Oriented Programming (OOP)"><img src="https://img.shields.io/badge/Object_Oriented_Programming_(OOP)-20B2AA?style=for-the-badge&logo=Android Architecture&logoColor=white" alt="Object-Oriented Programming (OOP)"></a>  
+<a href="" title="Object-Oriented Programming (OOP)"><img src="https://img.shields.io/badge/Object_Oriented_Programming_(OOP)-20B2AA?style=for-the-badge&logo=object-oriented-programming (OOP)&logoColor=white" alt="Object-Oriented Programming (OOP)"></a>  
   
 <a href="" title="Design Patterns"><img src="https://img.shields.io/badge/Design Patterns-0A75AD?style=for-the-badge&logo=Design Patterns&logoColor=white" alt="Design Patterns"></a>
 <a href="" title="SOLID Design Principles"><img src="https://img.shields.io/badge/SOLID Design Principles-333333?style=for-the-badge&logo=SOLID Design Principles&logoColor=white" alt="SOLID Design Principles"></a>
@@ -37,7 +37,7 @@
 <a href="https://git-scm.com/" title="Git"><img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
 <a href="https://github.com/" title="GitHub"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="" title="Agile Methodologies"><img src="https://img.shields.io/badge/Agile Methodologies-3121011.svg?style=for-the-badge&logo=Agile Methodologies" alt="Agile Methodologies"></a>
-<a href="https://maps.google.com" title="Google Maps"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-maps/default.svg?style=for-the-badge&logo=Google Maps" alt="Google Maps"></a>
+<a href="https://maps.google.com" title="Google Maps"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-maps/default.svg?style=for-the-badge&logo=Google Maps" alt="Google Maps" width="24" height="24"></a>
 <a href="" title="C++"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"></a>
   <a href="" title="SQL"><img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" alt="SQL"></a>
 
