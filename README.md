@@ -44,7 +44,7 @@
 
 ### My Works
 
-<img align="right" src="https://private-user-images.githubusercontent.com/37668158/731414049-53310278-4e18-4145-8ae0-4043f4e0683e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY1Njg2NjAsIm5iZiI6MTc5NjU2ODM2MCwicGF0aCI6Ii8zNzY2ODE1OC83MzE0MTQwNDktNTMzMTAyNzgtNGUxOC00MTQ1LThhZTAtNDA0M2Y0ZTA2ODNlLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjA2VDE0NDYwMFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWVkYzNiNDEzYTk1YTY3MWIxZmZhOGQyM2JmNmY1MWFhODdlMDgyNWM5MWM4OTQ5NjBhYjM5NmIxOGYxMmY5MjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.y7jwgVmUu473DelpR0BhswhXDkz0dB_ishbPVSzAOGQ" alt="Drobi" style="height: 440px; width:230px;" />
+<img align="right" src="https://github.com/user-attachments/assets/2a3c806a-4e86-450e-ae09-a9c032e99424" alt="Drobi" style="height: 440px; width:230px;" />
 
 ### Drobi
 Ride-hailing and driver applications featuring scheduled rides, transparent pricing, verified drivers, real-time trip tracking, and driver subscription management
@@ -62,7 +62,7 @@ Ride-hailing and driver applications featuring scheduled rides, transparent pric
 <p></a> <a href="https://play.google.com/store/apps/details?id=com.aait.drobi" target="_blank"><img alt="Repository" src="https://reefcentral.pt/wp-content/uploads/2019/04/get-on-google-play.png" style="height: 65px; width:160px;"/> </a><p>
 <hr>
   
-<img align="right" src="https://private-user-images.githubusercontent.com/37668158/731416904-b3e08de0-ac14-4fee-8e15-68f950697ded.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY1Njg2OTEsIm5iZiI6MTc5NjU2ODM5MSwicGF0aCI6Ii8zNzY2ODE1OC83MzE0MTY5MDQtYjNlMDhkZTAtYWMxNC00ZmVlLThlMTUtNjhmOTUwNjk3ZGVkLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjA2VDE0NDYzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQ4OTM4NWVjNGZmYjZhOTRjMzEwNmQ4ZDg5ZDU4OTVhNzgyMTQxOGVkMmU0MjUzMWY5OTQyZmE1NDZkNzIzN2MmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.y24B3_fGlrhs3BhTxYQkd9AMk155UEwRH1sqnnDhubY" alt="Drobi Captain" style="height: 440px; width:230px;" />
+<img align="right" src="https://github.com/user-attachments/assets/1c0ec3c9-d5a6-4f67-9379-b35824cd38d7" alt="Drobi Captain" style="height: 440px; width:230px;" />
 
 ### Drobi Captain
 Ride-hailing and driver applications featuring scheduled rides, transparent pricing, verified drivers, real-time trip tracking, and driver subscription management
