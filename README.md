@@ -49,7 +49,7 @@
 ### Drobi
 Ride-hailing and driver applications featuring scheduled rides, transparent pricing, verified drivers, real-time trip tracking, and driver subscription management
 
-#### Developed with
+#### Tech Stack
 - Kotlin
 - Hilt 
 - MVVM architecture
@@ -67,7 +67,7 @@ Ride-hailing and driver applications featuring scheduled rides, transparent pric
 ### Drobi Captain
 Ride-hailing and driver applications featuring scheduled rides, transparent pricing, verified drivers, real-time trip tracking, and driver subscription management
 
-#### Developed with
+#### Tech Stack
 - Kotlin
 - Hilt 
 - MVVM architecture
@@ -85,7 +85,7 @@ Ride-hailing and driver applications featuring scheduled rides, transparent pric
 ### My Taxi - ماي تاكسي
 lets you book taxis, transport passengers, or send packages across Saudi Arabia with ease. Enjoy smart ride options, ride-sharing, points rewards, real-time tracking, and flexible payment—all in one convenient app
 
-#### Developed with
+#### Tech Stack
 - Kotlin
 - Hilt 
 - MVVM architecture
@@ -104,7 +104,7 @@ lets you book taxis, transport passengers, or send packages across Saudi Arabia 
 lets you book taxis, transport passengers, or send packages across Saudi Arabia with ease. Enjoy smart ride options, ride-sharing, points rewards, real-time tracking, and flexible payment—all in one convenient app
 <br />
 
-#### Developed with
+#### Tech Stack
 - Kotlin
 - Hilt 
 - MVVM architecture
@@ -122,7 +122,7 @@ lets you book taxis, transport passengers, or send packages across Saudi Arabia 
 ### Musaaf - مسعف
 A healthcare services marketplace connecting users with healthcare providers, including laboratories, and pharmacies.
 
-#### Developed with
+#### Tech Stack
 - Kotlin
 - Hilt 
 - MVI architecture
@@ -140,7 +140,7 @@ A healthcare services marketplace connecting users with healthcare providers, in
   ### Qatret Maa - قطرة ماء
 As part of its efforts to enhance its services to families in need, the Al-Birr Charitable Society has developed a digital project to streamline the process of ordering water tank refills in an organized and efficient manner. The project aims to improve the beneficiaries' experience by providing a modern technological tool that allows them to easily submit their requests without the need for travel or long waits.
 
-#### Developed with
+#### Tech Stack
 - Kotlin
 - Hilt 
 - MVVM architecture
@@ -158,7 +158,7 @@ As part of its efforts to enhance its services to families in need, the Al-Birr 
 ### Mazadaty - مزاداتي
 An online auction application supporting live auction tracking and scheduled auctions, allowing users to participate in bidding activities.
 
-#### Developed with
+#### Tech Stack
 - Kotlin
 - Hilt 
 - MVVM architecture
@@ -176,7 +176,7 @@ An online auction application supporting live auction tracking and scheduled auc
 ### Nagdek - نجديك للذبائح
 A livestock marketplace application that enables customers to browse and select livestock based on their needs and preferences.
 
-#### Developed with
+#### Tech Stack
 - Kotlin
 - Hilt 
 - MVVM architecture
